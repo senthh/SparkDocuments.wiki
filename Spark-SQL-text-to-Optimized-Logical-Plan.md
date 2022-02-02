@@ -5,9 +5,13 @@
 When we write a Spark program to execute a sql query “SELECT CUST_NAME FROM CUSTOMERS”( for an example), Spark first does lexical analysis in order to check syntax and then creates token from that query text “SELECT CUST_NAME FROM CUSTOMERS”. This lexical Analysis is done by lexer. This Process also called as “Tokenization”. This Token will includes Operators “SELECT”, “FROM” and “WHERE” etc.,
 And then Parser (SqlBaseParser) creates Abstract Syntax Tree(AST), from the tokens, that will be later interpreted by Spark to build the logical plan using AstBuilder class.
 
+![](https://github.com/senthh/SparkDocuments/blob/main/AST.jpg)
+
 Spark uses library called ANTLR(Another Tool for Language Recognition)
 
 Sample Java Program for Lexer:
+
+![](https://github.com/senthh/SparkDocuments/blob/main/AST_Program.jpg)
 
 AST Output of above Java Code:
 
@@ -38,6 +42,7 @@ CommonTokenStream for tokens. Used by Lexer.
 
 Ref:
 [1] https://www.waitingforcode.com/apache-spark-sql/writing-custom-optimization-apache-spark-sql-parser/read
+
 [2] https://docs.ksqldb.io/en/latest/operate-and-deploy/how-it-works/
 
 
