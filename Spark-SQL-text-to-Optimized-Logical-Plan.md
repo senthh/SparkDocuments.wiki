@@ -41,6 +41,7 @@ CommonTokenStream for tokens. Used by Lexer.
 
 
 Ref:
+
 [1] https://www.waitingforcode.com/apache-spark-sql/writing-custom-optimization-apache-spark-sql-parser/read
 
 [2] https://docs.ksqldb.io/en/latest/operate-and-deploy/how-it-works/
